@@ -14,21 +14,19 @@
 _Tags that are not concerned by a function throws an XmlException_
 * getName() **[concerned] TagRegular TagClosing TagDoc TagScript TagSelfclosing**
 * getText() **[concerned] TagDoc TagScript XmlText TagComment**
-* setName(const std::string&) **[concerned] TagRegular TagClosing TagDoc TagScript TagSelfclosing**
-* removeAttribute(const std::string& attr) **[concerned] TagRegular TagSelfclosing**
-* setAttribute(const std::string& attr, const std::string& value) **[concerned] TagRegular TagSelfclosing**
-* setText(const std::string& value)
-* addXml(std::unique_ptr<Xml> xml)
-* removeXml(size_t index)
-* replaceXml(size_t index, std::unique_ptr<Xml> xml)
-* getName()
-* isAttribute(const std::string& name)
-* getAttributeValueOrElse(const std::string& attr, const std::string& other)
-* getText()
-* getXmlCount()
-* getXml(size_t index)
-* toString(const std::string& indent)
-* save(std::ofstream&, const std::string& indent)
+* setName(name) **[concerned] TagRegular TagClosing TagDoc TagScript TagSelfclosing**
+* removeAttribute(attr) **[concerned] TagRegular TagSelfclosing**
+* setAttribute(attr, cvalue) **[concerned] TagRegular TagSelfclosing**
+* setText(value) **[concerned] XmlText TagDoc TagScript**
+* addXml(xml) **[concerned] TagRegular**
+* removeXml(index) **[concerned] TagRegular**
+* replaceXml(index, xml) **[concerned] TagRegular**
+* isAttribute(name) **[concerned] TagRegular TagSelfclosing**
+* getAttributeValueOrElse(attr, other)
+* getXmlCount() **[concerned] TagRegular**
+* getXml(index) **[concerned] TagRegular**
+* toString(indent) 
+* save(std::ofstream&, indent)
 
 ****
 
@@ -44,7 +42,7 @@ _Tags that are not concerned by a function throws an XmlException_
 >  `arg="abc"` An argument must be named (conventionnal namming) then glued to an `=` symbol and the glued with a string section `" "`
 
 **Conventionnal Namming**
->  `=` `<` `>` symbols are forbidden (except if `\` is used before them
+>  `=` `<` `>` symbols are forbidden (except if `\` is used before them)
 
 ## XmlParser
 ### Parser operation
