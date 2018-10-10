@@ -9,7 +9,13 @@
 1. `abcd` Textual Content
 1. `ErrorTag` 
 
+## XmlDocument
+
+
 ## Rules
 * ` \ ` Makes the next character handled concidered as a regular character
 * `" "` Makes a string section where any charactere can be put in it
 * `arg="abc"`
+
+## XmlParser
+### Parser operation
