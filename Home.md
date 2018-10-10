@@ -13,12 +13,10 @@
 ## Tag Functions
 _Tags that are not concerned by a function throws an XmlException_
 * getName() **[concerned] TagRegular TagClosing TagDoc TagScript TagSelfclosing**
-* getText() **[concerned] TagRegular TagClosing TagDoc TagScript TagSelfclosing**
-* getName() **[concerned] TagRegular TagClosing TagDoc TagScript TagSelfclosing**
-* getText() **[concerned] TagRegular TagClosing TagDoc TagScript TagSelfclosing**
-* setName(const std::string&)
-* removeAttribute(const std::string& attr)
-* setAttribute(const std::string& attr, const std::string& value)
+* getText() **[concerned] TagDoc TagScript XmlText TagComment**
+* setName(const std::string&) **[concerned] TagRegular TagClosing TagDoc TagScript TagSelfclosing**
+* removeAttribute(const std::string& attr) **[concerned] TagRegular TagSelfclosing**
+* setAttribute(const std::string& attr, const std::string& value) **[concerned] TagRegular TagSelfclosing**
 * setText(const std::string& value)
 * addXml(std::unique_ptr<Xml> xml)
 * removeXml(size_t index)
@@ -44,3 +42,9 @@ _Tags that are not concerned by a function throws an XmlException_
 
 ## XmlParser
 ### Parser operation
+* `XmlParser(const Xml* root)` define the root xml as the absolute ancestor (can't access to sibling)
+* `next()` go to the next siblings xml tag, if there is no next return false else true
+* `previous()` go to the previous siblings xml tag, if there is no previous return false else true
+* `forward(size_t daughter)` go to the daughter of the current xml tag, if there is no forward return false else true
+* `backward()` go the parent xml, return false if the current xml is the absolute ancestor else true
+* `current()` return the current xml
