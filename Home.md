@@ -39,8 +39,10 @@ _Tags that are not concerned by a function throws an XmlException_
 **Anywhere**
 >  ` \ ` Makes the next character handled concidered as a regular character
 >  `" "` Makes a string section where any charactere can be put in it
+
 **Tag Arguments**
 >  `arg="abc"` An argument must be named (conventionnal namming) then glued to an `=` symbol and the glued with a string section `" "`
+
 **Conventionnal Namming**
 >  `= < >` symbols are forbidden 
 
