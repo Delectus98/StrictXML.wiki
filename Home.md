@@ -44,11 +44,11 @@ _Tags that are not concerned by a function throws an XmlException_
 >  `arg="abc"` An argument must be named (conventionnal namming) then glued to an `=` symbol and the glued with a string section `" "`
 
 **Conventionnal Namming**
->  `= < >` symbols are forbidden 
+>  `=` `<` `>` symbols are forbidden (except if `\` is used before them
 
 ## XmlParser
 ### Parser operation
-* `XmlParser(const Xml* root)` define the root xml as the absolute ancestor (can't access to sibling)
+* `XmlParser(const Xml* root)` define the root xml as the absolute ancestor (can't access to siblings)
 * `next()` go to the next siblings xml tag, if there is no next return false else true
 * `previous()` go to the previous siblings xml tag, if there is no previous return false else true
 * `forward(size_t daughter)` go to the daughter of the current xml tag, if there is no forward return false else true
