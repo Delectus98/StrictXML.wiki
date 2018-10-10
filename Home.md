@@ -1,7 +1,7 @@
 # StrictXML Library
 > open-source & cross-plateform
 ## Tag Type 
-1.`<  >` Regular Tag 
+`<  >` Regular Tag 
 `</ >` Closing Tag
 `< />` Selfclosing Tag
 `<??>` !DOCTYPE Tag
