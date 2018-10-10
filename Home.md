@@ -1,12 +1,12 @@
 # StrictXML Library
 > open-source & cross-plateform
 ## Tag Type 
-1. `<  >` Regular Tag 
-1. `</ >` Closing Tag
-1. `< />` Selfclosing Tag
-1. `<??>` Script Tag 
-1. `<! >` Doctype Tag
-1. `<!-->` Comment Tag
+1. `<  ` `  >` Regular Tag 
+1. `</ ` `  >` Closing Tag
+1. `<  ` ` />` Selfclosing Tag
+1. `<?  ` ` ?>` Script Tag 
+1. `<!  ` `  >` Doctype Tag
+1. `<!--` `-->` Comment Tag
 1. `abcd` Textual Content
 1. `ErrorTag` 
 
