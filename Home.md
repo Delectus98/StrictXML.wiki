@@ -10,6 +10,6 @@
 1. `ErrorTag` 
 
 ## Rules
-* ` \ ` Makes the next character handled concedered as a regular character
-* `" "` Makes a string section where charactere can be put in it
+* ` \ ` Makes the next character handled concidered as a regular character
+* `" "` Makes a string section where any charactere can be put in it
 * `arg="abc"`
