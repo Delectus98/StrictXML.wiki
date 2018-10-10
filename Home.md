@@ -9,6 +9,13 @@
 1. `abcd` Textual Content
 1. `ErrorTag` 
 
+## Tag Functions
+_Tags that are not concerned by a function throws an XmlException_
+* getName()
+**[concerned] TagRegular TagClosing TagDoc TagScript TagSelfclosing**
+* getText()
+****
+
 ## XmlDocument
 
 
