@@ -14,6 +14,7 @@ _Tags that are not concerned by a function throws an XmlException_
 * getName()
 **[concerned] TagRegular TagClosing TagDoc TagScript TagSelfclosing**
 * getText()
+**[concerned] TagRegular TagClosing TagDoc TagScript TagSelfclosing**
 ****
 
 ## XmlDocument
