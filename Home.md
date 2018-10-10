@@ -35,10 +35,12 @@ _Tags that are not concerned by a function throws an XmlException_
 ## XmlDocument
 
 
-## Rules
+## Writing Rules
+**Anywhere**
 * ` \ ` Makes the next character handled concidered as a regular character
 * `" "` Makes a string section where any charactere can be put in it
-* `arg="abc"`
+**Tag Arguments**
+* `arg="abc"` An argument must be named (conventionnal namming) then glued to an `=` symbol and the glued with a string section `" "`
 
 ## XmlParser
 ### Parser operation
