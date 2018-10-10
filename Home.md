@@ -9,6 +9,8 @@
 `abcd` Textual Content
 
 ## Rules
+***
+
 ` \ ` Makes the next character handled concedered as a regular character
 `" "` Makes a string section where charactere can be put in it
 `arg="abc"`
