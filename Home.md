@@ -40,7 +40,7 @@ _Tags that are not concerned by a function throws an XmlException_
 >  `" "` Makes a string section where any charactere can be put in it
 
 **Tag Arguments**
->  `arg="abc"` An argument must be named (conventionnal namming) then glued to an `=` symbol and the glued with a string section `" "`
+>  `arg="abc"` An argument must be named (conventionnal namming) then glued to an `=` symbol and the glued with a string section `" "`. `arg= "abc"` or `arg ="abc"` are forbidden.
 
 **Conventionnal Namming**
 >  `=` `<` `>` symbols are forbidden (except if `\` is used before them)
