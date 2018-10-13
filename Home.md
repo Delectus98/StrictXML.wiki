@@ -1,5 +1,6 @@
 # StrictXML Library
-> open-source & cross-plateform
+> open-source & cross-plateform. Gives simple tools for c++ developpers to write, read a Xml document.
+StrictXml : Strict for simplicity, Xml for data structuration.
 ## Tag Type 
 1. `<  ` `  >` Regular Tag 
 1. `</ ` `  >` Closing Tag
