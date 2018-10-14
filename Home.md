@@ -25,9 +25,9 @@ _Tags that are not concerned by a function throws an XmlException_
 * isAttribute(name)
 
 >  TagRegular
-* addXml(xml) **[concerned] TagRegular**
-* removeXml(index) **[concerned] TagRegular**
-* replaceXml(index, xml) **[concerned] TagRegular**
+* addXml(xml)
+* removeXml(index)
+* replaceXml(index, xml)
 * getAttributeValueOrElse(attr, other)
 * getXmlCount()
 * getXml(index)
@@ -43,13 +43,13 @@ _Tags that are not concerned by a function throws an XmlException_
 
 ## Writing Rules
 **Anywhere**
->  ` \ ` Makes the next character handled concidered as a regular character
+>  ` \ ` Makes the next character handled concidered as a regular character (Remove the next character semantic)
 >  `" "` Makes a string section where any charactere can be put in it
 
 **Tag Arguments**
 >  `arg="abc"` An argument must be named (conventionnal namming) then glued to an `=` symbol and the glued with a string section `" "`. `arg= "abc"` or `arg ="abc"` are forbidden.
 
-**Conventionnal Namming**
+**Conventionnal Namming (Attributes Name, Tag Name)**
 >  `=` `<` `>` symbols are forbidden (except if `\` is used before them)
 
 ## XmlParser
