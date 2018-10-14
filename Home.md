@@ -44,6 +44,7 @@ _Tags that are not concerned by a function throws an XmlException_
 ## Writing Rules
 **Anywhere**
 >  ` \ ` Makes the next character handled concidered as a regular character (Remove the next character semantic)
+
 >  `" "` Makes a string section where any charactere can be put in it
 
 **Tag Arguments**
