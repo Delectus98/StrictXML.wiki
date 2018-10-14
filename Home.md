@@ -13,7 +13,7 @@ StrictXml : Strict for simplicity, Xml for data structuration.
 
 ## Tag Functions
 _Tags that are not concerned by a function throws an XmlException_
-* getName() **[concerned] TagRegular TagClosing TagDoc TagScript TagSelfclosing**
+* getName() > TagRegular TagClosing TagDoc TagScript TagSelfclosing
 * getText() **[concerned] TagDoc TagScript XmlText TagComment**
 * setName(name) **[concerned] TagRegular TagClosing TagDoc TagScript TagSelfclosing**
 * removeAttribute(attr) **[concerned] TagRegular TagSelfclosing**
