@@ -1,6 +1,6 @@
 # StrictXML Library
 > open-source & cross-plateform. Gives simple tools for c++ developpers to write, read a Xml document.
-StrictXml : Strict for simplicity, Xml for data structuration.
+StrictXml : Strict for simplicity and for picky, Xml for data structuration.
 ## Tag Type 
 1. `<  ` `  >` Regular Tag 
 1. `</ ` `  >` Closing Tag
@@ -39,6 +39,15 @@ _Tags that are not concerned by a function throws an XmlException_
 ****
 
 ## XmlDocument
+### Ill formed document cases
+1.Opening Regular Tag but do not close it with Closing Tag
+1.Writing a specific tag type without glued tag type identifier to the chevrons
+1.Writing a tag argument without value
+1.Not writing a tag argument inside a Regular Tag or Selfclosing Tag
+1.Writing a tag argument assignation with spaces between argument name or argument value or `=` symbol
+1.Use special char at wrong place without `\`
+1.Writing a closing tag whereas there is no regular tag with the same name
+1.Writing tags inside tag head
 
 
 ## Writing Rules
