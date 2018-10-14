@@ -13,20 +13,26 @@ StrictXml : Strict for simplicity, Xml for data structuration.
 
 ## Tag Functions
 _Tags that are not concerned by a function throws an XmlException_
-* getName() 
 >  TagRegular TagClosing TagDoc TagScript TagSelfclosing
-* getText() **[concerned] TagDoc TagScript XmlText TagComment**
-* setName(name) **[concerned] TagRegular TagClosing TagDoc TagScript TagSelfclosing**
-* removeAttribute(attr) **[concerned] TagRegular TagSelfclosing**
-* setAttribute(attr, cvalue) **[concerned] TagRegular TagSelfclosing**
-* setText(value) **[concerned] XmlText TagDoc TagScript**
+* getName() 
+* setName(name)
+>  TagDoc TagScript XmlText TagComment
+* getText()
+* setText(value)
+>  TagRegular TagSelfclosing
+* removeAttribute(attr)
+* setAttribute(attr, cvalue) 
+* isAttribute(name)
+
+>  TagRegular
 * addXml(xml) **[concerned] TagRegular**
 * removeXml(index) **[concerned] TagRegular**
 * replaceXml(index, xml) **[concerned] TagRegular**
-* isAttribute(name) **[concerned] TagRegular TagSelfclosing**
 * getAttributeValueOrElse(attr, other)
-* getXmlCount() **[concerned] TagRegular**
-* getXml(index) **[concerned] TagRegular**
+* getXmlCount()
+* getXml(index)
+
+>  TagRegular TagClosing TagDoc TagScript TagSelfclosing XmlText TagComment
 * toString(indent) 
 * save(std::ofstream&, indent)
 
