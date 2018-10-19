@@ -62,6 +62,10 @@ _Tags that are not concerned by a function throws an XmlException_
 **Conventionnal Namming (Attributes Name, Tag Name)**
 >  `"` `=` `<` `>` symbols are forbidden (except if `\` is used before them even if it's not advised)
 
+**Conventionnal StrictXml Document (Attributes Name, Tag Name)**
+>  `"` `=` `<` `>` symbols are forbidden (except if `\` is used before them even if it's not advised) for XmlText
+
+
 ## XmlParser
 ### Parser operation
 * `XmlParser(const Xml* root)` define the root xml as the absolute ancestor (can't access to siblings)
