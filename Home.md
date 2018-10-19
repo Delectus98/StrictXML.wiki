@@ -67,7 +67,7 @@ _Tags that are not concerned by a function throws an XmlException_
 *  `=`
 * `"`value`"` (where value can't contains `"` except if `\` is place before)
 
-**Conventionnal StrictXml Document Text**
+**Conventionnal Text Input**
 >  `"` `<` `>` symbols are forbidden (except if `\` is used before them even if it's not advised) for XmlText
 
 
