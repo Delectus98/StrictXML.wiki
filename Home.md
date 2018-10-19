@@ -52,7 +52,7 @@ _Tags that are not concerned by a function throws an XmlException_
 
 ## Writing Rules
 **Anywhere**
->  ` \ ` Makes the next character handled concidered as a regular character (Remove the next character semantic) Replace & operator from html.
+>  ` \ ` Makes the next character handled concidered as a regular character (Removes the next character's semantic). Replace '&' operator from html. Can't be use for naming tag and for naming arguments.
 
 >  `" "` Makes a string section where any character can be put in it except if `\` is used (how to put `\` between quotes : `"\\"` -> `"\"`)
 
