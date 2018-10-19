@@ -2,12 +2,12 @@
 > open-source & cross-plateform. Gives simple tools for c++ developpers to write, read a Xml document.
 StrictXml : Strict for simplicity and for picky, Xml for data structuration.
 ## Tag Type 
-1. `<  ` `  >` Regular Tag 
-1. `</ ` `  >` Closing Tag
-1. `<  ` ` />` Selfclosing Tag
-1. `<?  ` ` ?>` Script Tag 
-1. `<!  ` `  >` Doctype Tag
-1. `<!--` `-->` Comment Tag
+1. `<  `  `  >` Regular Tag 
+1. `</ `  `  >` Closing Tag
+1. `<  `  ` />` Selfclosing Tag
+1. `<?  `  ` ?>` Script Tag 
+1. `<!  `  `  >` Doctype Tag
+1. `<!--`  `-->` Comment Tag
 1. `abcd` Textual Content
 1. `ErrorTag` 
 
