@@ -65,7 +65,7 @@ _Tags that are not concerned by a function throws an XmlException_
 **Conventionnal Attribute Namming (Attributes Name, Tag Name)**
 *  name (conventionnal namming)
 *  `=`
-* `"` value `"` quotes. where value can't contains `"` except if `\` is place before.
+* `"` value `"` (where value can't contains `"` except if `\` is place before)
 
 **Conventionnal StrictXml Document Text**
 >  `"` `<` `>` symbols are forbidden (except if `\` is used before them even if it's not advised) for XmlText
