@@ -42,8 +42,8 @@ _Tags that are not concerned by a function throws an XmlException_
 ### Ill formed document cases
 1. Opening Regular Tag but do not close it with Closing Tag
 1. Writing a specific tag type without glued tag type identifier to the chevrons
-1. Writing a tag argument without value
-1. Not writing a tag argument inside a Regular Tag or Selfclosing Tag
+1. Writing a tag argument without value [REMOVED]
+1. Writing a tag argument inside a ClosingTag
 1. Writing a tag argument assignation with spaces between argument name or argument value or `=` symbol
 1. Use special char at wrong place without `\`
 1. Writing a closing tag whereas there is no regular tag with the same name
