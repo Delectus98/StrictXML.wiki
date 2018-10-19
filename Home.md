@@ -52,9 +52,9 @@ _Tags that are not concerned by a function throws an XmlException_
 
 ## Writing Rules
 **Anywhere**
->  ` \ ` Makes the next character handled concidered as a regular character (Remove the next character semantic)
+>  ` \ ` Makes the next character handled concidered as a regular character (Remove the next character semantic) Replace & operator from html.
 
->  `" "` Makes a string section where any character can be put in it
+>  `" "` Makes a string section where any character can be put in it except if `\` is used (how to put `\` between quotes : "\\" -> "\")
 
 **Tag Arguments**
 >  `arg="abc"` An argument must be named (conventionnal namming) then glued to an `=` symbol and the glued with a string section `" "`. `arg= "abc"` or `arg ="abc"` are forbidden.
