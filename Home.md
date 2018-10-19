@@ -60,12 +60,12 @@ _Tags that are not concerned by a function throws an XmlException_
 >  `arg="abc"` An argument must be named (conventionnal namming) then glued to an `=` symbol and the glued with a string section `" "`. `arg= "abc"` or `arg ="abc"` are forbidden.
 
 **Conventionnal Namming**
->  `"` `=` `<` `>` `/` ` ` symbols are forbidden (except if `\` is used before them even if it's not advised).
+>  `"` `=` `<` `>` `/` ` ` : symbols are forbidden.
 
-**Conventionnal Attribute Namming (Attributes Name, Tag Name)**
+**Conventionnal Attribute**
 *  name (conventionnal namming)
 *  `=`
-* `"` value `"` (where value can't contains `"` except if `\` is place before)
+* `"`value`"` (where value can't contains `"` except if `\` is place before)
 
 **Conventionnal StrictXml Document Text**
 >  `"` `<` `>` symbols are forbidden (except if `\` is used before them even if it's not advised) for XmlText
